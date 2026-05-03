@@ -98,5 +98,5 @@ The dashboard shows:
 
 ## 👤 Author
 
-**Your Name**
+**Mohamed Aysha**
 [GitHub](https://github.com/9124205067-cmyk/ai-etl-pipeline.git)

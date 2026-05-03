@@ -1,0 +1,53 @@
+{
+  "columns": {
+    "order_id": {
+      "correct_type": "integer",
+      "nullable": false,
+      "quality_rule": "must be a positive integer",
+      "issues_found": "no issues"
+    },
+    "customer_name": {
+      "correct_type": "string",
+      "nullable": false,
+      "quality_rule": "must not be empty",
+      "issues_found": "no issues"
+    },
+    "email": {
+      "correct_type": "email",
+      "nullable": true,
+      "quality_rule": "must match email format",
+      "issues_found": "invalid email address in row 3"
+    },
+    "amount": {
+      "correct_type": "float",
+      "nullable": false,
+      "quality_rule": "must be a non-negative number",
+      "issues_found": "negative value in row 2"
+    },
+    "category": {
+      "correct_type": "string",
+      "nullable": false,
+      "quality_rule": "must be one of the predefined categories",
+      "issues_found": "no issues"
+    },
+    "order_date": {
+      "correct_type": "date",
+      "nullable": false,
+      "quality_rule": "must be in YYYY-MM-DD format",
+      "issues_found": "no issues"
+    },
+    "quantity": {
+      "correct_type": "integer",
+      "nullable": false,
+      "quality_rule": "must be a positive integer",
+      "issues_found": "no issues"
+    },
+    "country": {
+      "correct_type": "string",
+      "nullable": true,
+      "quality_rule": "must be a valid country name",
+      "issues_found": "no issues"
+    }
+  },
+  "summary": "The dataset has some data quality issues, including an invalid email address and a negative amount value. Overall, the data is well-structured, but requires some validation and cleaning to ensure accuracy and consistency."
+}

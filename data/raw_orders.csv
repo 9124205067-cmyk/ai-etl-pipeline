@@ -1,0 +1,11 @@
+order_id,customer_name,email,amount,category,order_date,quantity,country
+1,Alice,alice@gmail.com,100.5,Electronics,2024-01-01,1,USA
+2,Bob,bob@yahoo.com,200.0,Clothing,2024-01-02,2,UK
+3,Charlie,charlie@gmail.com,-50.0,Electronics,2024-01-03,1,USA
+4,David,INVALID_EMAIL,400.0,Food,2024-01-04,3,India
+5,Eve,eve@gmail.com,500.0,Clothing,2024-01-05,2,UK
+6,Frank,frank@yahoo.com,600.0,Food,2024-01-06,1,USA
+7,Grace,grace@gmail.com,700.0,Electronics,2024-01-07,4,India
+8,Heidi,heidi@gmail.com,800.0,Clothing,2024-01-08,2,UK
+9,Ivan,ivan@gmail.com,900.0,Food,2024-01-09,3,USA
+10,Julia,,1000.0,Electronics,NOT_A_DATE,1,
